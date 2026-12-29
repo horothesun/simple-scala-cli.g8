@@ -1,5 +1,5 @@
-$if(use_scala_3.truthy)$//> using scala 3.8.4
-$else$//> using scala 2.13.16
+$if(use_scala_3.truthy)$//> using scala 3.9.0
+$else$//> using scala 2.13.18
 $endif$
 $if(use_scala_native.truthy)$//> using platform native
 //> using nativeVersion 0.4.17
