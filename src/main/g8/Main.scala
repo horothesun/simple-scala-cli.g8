@@ -20,7 +20,7 @@ $if(use_scala_native.truthy)$//> using platform native
 //> using test.dep org.typelevel::discipline-core_native0.4:1.6.0
 //> using test.dep org.typelevel::discipline-munit_native0.4:2.0.0-M3
 //
-$else$//> using jvm temurin:21
+$else$//> using jvm temurin:25
 //
 //> using dep org.typelevel::cats-core:2.13.0
 //> using dep org.typelevel::kittens:3.5.0
